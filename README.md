@@ -8,8 +8,8 @@ Executive Operations, Data Analytics & Applied AI portfolio by **Beverley Anyang
 - [03 – Reconciliation & Critical-Path Tracking](projects/03-reconciliation-and-critical-path.md): End-to-end workflow dependency tracking, traffic-light risk visibility, Excel/SQL reconciliation, and forecasting.
 
 ## Live Demos & Portfolio Links
-- **Portfolio Website:** `[Insert Your Lovable Portfolio URL]`
-- **Interactive Command Center:** `[Insert Your v0 Dashboard URL]`
+- **Executive Operations & Applied AI Portfolio:** `[https://v0.app/beverleyanyango8-5275/chat/interactive-ceo-ops-dashboard-lY64e3838l5]`
+- **CEO & Business Operations Command Center:** `[https://v0.app/beverleyanyango8-5275/chat/interactive-ceo-ops-dashboard-lY64e3838l5]`
 
 ## Data & Privacy Note
 All sample records, metrics, and scenarios in this repository are illustrative or sanitized for demonstration purposes.
